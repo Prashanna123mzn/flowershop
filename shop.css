@@ -1,0 +1,93 @@
+.nav{
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+    border-bottom: 1px solid rgb(210, 208, 208);
+    position: fixed;
+    top: 0;
+    left: 0;
+     width: 100%; /* Ensures it stretches across the screen */
+     z-index: 1000;
+    background-color: white;
+}
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+.logo{
+    font-size: 14px;
+    font-weight: bold;
+}
+.items{
+    font-size: 12px;
+    font-weight: normal;
+    display: flex;
+    justify-content: space-around;
+    gap: 25px;
+}
+.heading{
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+   
+}
+.products{
+    display: flex;
+    flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 80px auto 0 auto;
+  padding: 0 20px;
+  margin-bottom: 100px;
+}
+.products h1{
+    font-size: 22px;
+    margin-bottom: 50px;
+}
+.products img{
+    width: 240px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.product-name{
+    font-weight: bold;
+    margin-bottom: 0;
+}
+.product-description{
+    color: rgb(92, 92, 154);
+    margin-top: -15px;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+.product-list1{
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+}
+.footer{
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid gray;
+    padding: 70px;
+}
+.footer-items{
+    font-size: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.footer button{
+    border: none;
+    background-color: rgb(214, 212, 212);
+    padding: 10px 85px;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+input::placeholder,
+textarea::placeholder {
+  font-size: 12px;
+}   
